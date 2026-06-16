@@ -1,0 +1,298 @@
+<mxfile host="app.diagrams.net" modified="2026-06-01T10:00:00.000Z" agent="streetbite" version="22.0.0" type="device">
+  <diagram id="streetbite-erd" name="StreetBite ERD">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- ====================== food_trucki ====================== -->
+        <mxCell id="t_truck" value="food_trucki" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fontSize=14;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="260" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="t_truck_r1" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" vertex="1" parent="t_truck">
+          <mxGeometry y="30" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_truck_pk" value="PK  truck_id : INT" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=12;fontStyle=4;" vertex="1" parent="t_truck_r1">
+          <mxGeometry width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_truck_r2" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" vertex="1" parent="t_truck">
+          <mxGeometry y="56" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_truck_c2" value="     nazwa : VARCHAR(60)" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=12;" vertex="1" parent="t_truck_r2">
+          <mxGeometry width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_truck_r3" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" vertex="1" parent="t_truck">
+          <mxGeometry y="82" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_truck_c3" value="UQ  nr_rejestracyjny : VARCHAR(10)" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=12;" vertex="1" parent="t_truck_r3">
+          <mxGeometry width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_truck_r4" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" vertex="1" parent="t_truck">
+          <mxGeometry y="108" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_truck_c4" value="     rok_produkcji : SMALLINT" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=12;" vertex="1" parent="t_truck_r4">
+          <mxGeometry width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_truck_r5" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" vertex="1" parent="t_truck">
+          <mxGeometry y="134" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_truck_c5" value="     aktywny : BOOLEAN" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=12;" vertex="1" parent="t_truck_r5">
+          <mxGeometry width="260" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- ====================== pracownicy ====================== -->
+        <mxCell id="t_prac" value="pracownicy" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fontSize=14;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="40" y="240" width="260" height="212" as="geometry" />
+        </mxCell>
+        <mxCell id="t_prac_r1" value="PK  pracownik_id : INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;fontStyle=4;" vertex="1" parent="t_prac">
+          <mxGeometry y="30" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_prac_r2" value="     imie : VARCHAR(40)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_prac">
+          <mxGeometry y="56" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_prac_r3" value="     nazwisko : VARCHAR(60)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_prac">
+          <mxGeometry y="82" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_prac_r4" value="UQ  pesel : CHAR(11)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_prac">
+          <mxGeometry y="108" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_prac_r5" value="     telefon : VARCHAR(15)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_prac">
+          <mxGeometry y="134" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_prac_r6" value="     stawka_godzinowa : DECIMAL(6,2)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_prac">
+          <mxGeometry y="160" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_prac_r7" value="     data_zatrudnienia : DATE" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_prac">
+          <mxGeometry y="186" width="260" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- ====================== lokalizacje ====================== -->
+        <mxCell id="t_lok" value="lokalizacje" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fontSize=14;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="40" y="490" width="260" height="186" as="geometry" />
+        </mxCell>
+        <mxCell id="t_lok_r1" value="PK  lokalizacja_id : INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;fontStyle=4;" vertex="1" parent="t_lok">
+          <mxGeometry y="30" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_lok_r2" value="UQ  nazwa : VARCHAR(80)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_lok">
+          <mxGeometry y="56" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_lok_r3" value="UQ  miasto : VARCHAR(60)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_lok">
+          <mxGeometry y="82" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_lok_r4" value="     adres : VARCHAR(120)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_lok">
+          <mxGeometry y="108" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_lok_r5" value="     typ : ENUM" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_lok">
+          <mxGeometry y="134" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_lok_r6" value="     pojemnosc_osob : INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_lok">
+          <mxGeometry y="160" width="260" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- ====================== kategorie ====================== -->
+        <mxCell id="t_kat" value="kategorie" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fontSize=14;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="360" y="40" width="220" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="t_kat_r1" value="PK  kategoria_id : INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;fontStyle=4;" vertex="1" parent="t_kat">
+          <mxGeometry y="30" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_kat_r2" value="UQ  nazwa : VARCHAR(40)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_kat">
+          <mxGeometry y="56" width="220" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- ====================== dania ====================== -->
+        <mxCell id="t_dania" value="dania" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fontSize=14;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="360" y="160" width="260" height="238" as="geometry" />
+        </mxCell>
+        <mxCell id="t_dania_r1" value="PK  danie_id : INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;fontStyle=4;" vertex="1" parent="t_dania">
+          <mxGeometry y="30" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_dania_r2" value="UQ  nazwa : VARCHAR(80)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_dania">
+          <mxGeometry y="56" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_dania_r3" value="     opis : VARCHAR(255)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_dania">
+          <mxGeometry y="82" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_dania_r4" value="     cena : DECIMAL(7,2)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_dania">
+          <mxGeometry y="108" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_dania_r5" value="     koszt_skladnikow : DECIMAL(7,2)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_dania">
+          <mxGeometry y="134" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_dania_r6" value="FK  kategoria_id : INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;fontStyle=2;" vertex="1" parent="t_dania">
+          <mxGeometry y="160" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_dania_r7" value="     wegetarianskie : BOOLEAN" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_dania">
+          <mxGeometry y="186" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_dania_r8" value="     weganskie : BOOLEAN" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_dania">
+          <mxGeometry y="212" width="260" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- ====================== alergeny ====================== -->
+        <mxCell id="t_aler" value="alergeny" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fontSize=14;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="360" y="440" width="220" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="t_aler_r1" value="PK  alergen_id : INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;fontStyle=4;" vertex="1" parent="t_aler">
+          <mxGeometry y="30" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_aler_r2" value="UQ  nazwa : VARCHAR(40)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_aler">
+          <mxGeometry y="56" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_aler_r3" value="     opis : VARCHAR(120)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_aler">
+          <mxGeometry y="82" width="220" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- ====================== dania_alergeny ====================== -->
+        <mxCell id="t_da" value="dania_alergeny  (M:N)" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fontSize=14;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="680" y="440" width="240" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="t_da_r1" value="PK,FK  danie_id : INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;fontStyle=4;" vertex="1" parent="t_da">
+          <mxGeometry y="30" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_da_r2" value="PK,FK  alergen_id : INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;fontStyle=4;" vertex="1" parent="t_da">
+          <mxGeometry y="56" width="240" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- ====================== truck_menu ====================== -->
+        <mxCell id="t_tm" value="truck_menu  (M:N)" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fontSize=14;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="680" y="60" width="240" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="t_tm_r1" value="PK,FK  truck_id : INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;fontStyle=4;" vertex="1" parent="t_tm">
+          <mxGeometry y="30" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_tm_r2" value="PK,FK  danie_id : INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;fontStyle=4;" vertex="1" parent="t_tm">
+          <mxGeometry y="56" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_tm_r3" value="     cena_lokalna : DECIMAL(7,2)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_tm">
+          <mxGeometry y="82" width="240" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- ====================== eventy ====================== -->
+        <mxCell id="t_ev" value="eventy" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="980" y="200" width="260" height="212" as="geometry" />
+        </mxCell>
+        <mxCell id="t_ev_r1" value="PK  event_id : INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;fontStyle=4;" vertex="1" parent="t_ev">
+          <mxGeometry y="30" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_ev_r2" value="FK  truck_id : INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;fontStyle=2;" vertex="1" parent="t_ev">
+          <mxGeometry y="56" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_ev_r3" value="FK  lokalizacja_id : INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;fontStyle=2;" vertex="1" parent="t_ev">
+          <mxGeometry y="82" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_ev_r4" value="     data_eventu : DATE" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_ev">
+          <mxGeometry y="108" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_ev_r5" value="     godzina_start : TIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_ev">
+          <mxGeometry y="134" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_ev_r6" value="     godzina_koniec : TIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_ev">
+          <mxGeometry y="160" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_ev_r7" value="     status : ENUM" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_ev">
+          <mxGeometry y="186" width="260" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- ====================== event_pracownicy ====================== -->
+        <mxCell id="t_ep" value="event_pracownicy  (M:N)" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fontSize=14;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="980" y="500" width="260" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="t_ep_r1" value="PK,FK  event_id : INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;fontStyle=4;" vertex="1" parent="t_ep">
+          <mxGeometry y="30" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_ep_r2" value="PK,FK  pracownik_id : INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;fontStyle=4;" vertex="1" parent="t_ep">
+          <mxGeometry y="56" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_ep_r3" value="     godziny_przepracowane : DECIMAL(4,2)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_ep">
+          <mxGeometry y="82" width="260" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- ====================== sprzedaz ====================== -->
+        <mxCell id="t_sp" value="sprzedaz" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fontSize=14;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="220" width="240" height="186" as="geometry" />
+        </mxCell>
+        <mxCell id="t_sp_r1" value="PK  sprzedaz_id : INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;fontStyle=4;" vertex="1" parent="t_sp">
+          <mxGeometry y="30" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_sp_r2" value="FK  event_id : INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;fontStyle=2;" vertex="1" parent="t_sp">
+          <mxGeometry y="56" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_sp_r3" value="FK  danie_id : INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;fontStyle=2;" vertex="1" parent="t_sp">
+          <mxGeometry y="82" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_sp_r4" value="     ilosc : INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_sp">
+          <mxGeometry y="108" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_sp_r5" value="     cena_jednostkowa : DECIMAL(7,2)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_sp">
+          <mxGeometry y="134" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="t_sp_r6" value="     data_godzina : DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;fontSize=12;" vertex="1" parent="t_sp">
+          <mxGeometry y="160" width="240" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- =============== KRAWEDZIE (relacje) =============== -->
+        <!-- kategorie 1:N dania -->
+        <mxCell id="e_kat_dania" style="edgeStyle=entityRelationEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;startArrow=ERone;endArrow=ERmany;startFill=0;endFill=0;" edge="1" parent="1" source="t_kat" target="t_dania">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- food_trucki 1:N truck_menu -->
+        <mxCell id="e_truck_tm" style="edgeStyle=entityRelationEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=ERone;endArrow=ERmany;startFill=0;endFill=0;" edge="1" parent="1" source="t_truck" target="t_tm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- dania 1:N truck_menu -->
+        <mxCell id="e_dania_tm" style="edgeStyle=entityRelationEdgeStyle;rounded=0;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.7;entryDx=0;entryDy=0;startArrow=ERone;endArrow=ERmany;startFill=0;endFill=0;" edge="1" parent="1" source="t_dania" target="t_tm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- dania 1:N dania_alergeny -->
+        <mxCell id="e_dania_da" style="edgeStyle=entityRelationEdgeStyle;rounded=0;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;startArrow=ERone;endArrow=ERmany;startFill=0;endFill=0;" edge="1" parent="1" source="t_dania" target="t_da">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- alergeny 1:N dania_alergeny -->
+        <mxCell id="e_aler_da" style="edgeStyle=entityRelationEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.7;entryDx=0;entryDy=0;startArrow=ERone;endArrow=ERmany;startFill=0;endFill=0;" edge="1" parent="1" source="t_aler" target="t_da">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- food_trucki 1:N eventy -->
+        <mxCell id="e_truck_ev" style="edgeStyle=entityRelationEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.2;entryDx=0;entryDy=0;startArrow=ERone;endArrow=ERmany;startFill=0;endFill=0;" edge="1" parent="1" source="t_truck" target="t_ev">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- lokalizacje 1:N eventy -->
+        <mxCell id="e_lok_ev" style="edgeStyle=entityRelationEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=ERone;endArrow=ERmany;startFill=0;endFill=0;" edge="1" parent="1" source="t_lok" target="t_ev">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- eventy 1:N event_pracownicy -->
+        <mxCell id="e_ev_ep" style="edgeStyle=entityRelationEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;startArrow=ERone;endArrow=ERmany;startFill=0;endFill=0;" edge="1" parent="1" source="t_ev" target="t_ep">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- pracownicy 1:N event_pracownicy -->
+        <mxCell id="e_prac_ep" style="edgeStyle=entityRelationEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=ERone;endArrow=ERmany;startFill=0;endFill=0;" edge="1" parent="1" source="t_prac" target="t_ep">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- eventy 1:N sprzedaz -->
+        <mxCell id="e_ev_sp" style="edgeStyle=entityRelationEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;startArrow=ERone;endArrow=ERmany;startFill=0;endFill=0;" edge="1" parent="1" source="t_ev" target="t_sp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- dania 1:N sprzedaz -->
+        <mxCell id="e_dania_sp" style="edgeStyle=entityRelationEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.6;entryDx=0;entryDy=0;startArrow=ERone;endArrow=ERmany;startFill=0;endFill=0;" edge="1" parent="1" source="t_dania" target="t_sp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- =============== LEGENDA =============== -->
+        <mxCell id="legend" value="Legenda&#10;&#10;PK - klucz glowny&#10;FK - klucz obcy&#10;UQ - unique&#10;&#10;niebieskie - encje slownikowe&#10;zielone    - dania/alergeny/kategorie&#10;pomarancz. - tabele lacznikowe (M:N)&#10;zolte      - eventy&#10;rozowe     - sprzedaz (fakty)" style="text;html=1;strokeColor=#666;fillColor=#f5f5f5;align=left;verticalAlign=top;whiteSpace=wrap;rounded=1;fontSize=11;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="500" width="240" height="180" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
